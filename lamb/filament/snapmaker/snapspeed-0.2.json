@@ -4,5 +4,6 @@
     "inherits": "Snapmaker PLA SnapSpeed @lamb 0.2 nozzle",
     "filament_id": "LMBS00",
     "filament_vendor": "Snapmaker",
-    "compatible_printers_condition": "nozzle_diameter[0] == 0.2"
+    "compatible_printers_condition": "nozzle_diameter[0] == 0.2",
+    "filament_max_volumetric_speed": "5"
 }
