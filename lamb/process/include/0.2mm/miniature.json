@@ -1,5 +1,7 @@
 
 {
     "enable_support": "1",
-    "wall_loops": "5"
+    "tree_support_wall_count": "2",
+    "wall_loops": "10",
+    "wipe_tower_bridging": "5"
 }
