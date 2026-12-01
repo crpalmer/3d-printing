@@ -3,6 +3,9 @@
     "prime_tower_width": "12",
     "prime_volume": "5",
     "single_extruder_multi_material_priming": "1",
+    "slicing_pipeline_plugin": [
+        "U1 print setup"
+    ],
     "support_type": "tree(auto)",
     "wipe_tower_rib_width": "2",
     "wipe_tower_wall_type": "rib"
