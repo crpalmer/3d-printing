@@ -1,9 +1,10 @@
 
 {
+    "alternate_extra_wall": "1",
     "enable_support": "1",
     "high_precision_gcode": "1",
     "raft_first_layer_expansion": "5",
     "tree_support_wall_count": "2",
-    "wall_loops": "10",
+    "wall_loops": "5",
     "wipe_tower_bridging": "5"
 }
