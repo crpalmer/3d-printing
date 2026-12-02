@@ -8,5 +8,5 @@
     ],
     "support_type": "tree(auto)",
     "wipe_tower_rib_width": "2",
-    "wipe_tower_wall_type": "rib"
+    "wipe_tower_wall_type": "cone"
 }
