@@ -1,6 +1,6 @@
 {
     "name": "lamb",
-    "version": "01.00.00.78",
+    "version": "01.00.00.91",
     "force_update": "0",
     "description": "Lam-B's printers",
     "machine_model_list": [
@@ -243,6 +243,10 @@
 
 	{ "comment": "----------------------------- U1 profiles  -------------------------------" },
 
+	{
+            "name": " 0.05mm miniature PVA @U1 (0.2 and 0.4 nozzle)",
+            "sub_path": "process/U1/0.05mm miniature PVA @U1 (0.2 and 0.4 nozzle).json"
+        },
 	{
             "name": " 0.08mm miniature @U1 (0.2 nozzle)",
             "sub_path": "process/U1/0.08mm miniature @U1 (0.2 nozzle).json"
