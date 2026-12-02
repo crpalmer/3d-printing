@@ -59,11 +59,14 @@ def combine_json(config1, config2, overwrite_name=False):
 def read_json_and_handle_lamb_includes(includes_path, filename):
     json = read_json(filename)
     if "lamb-includes" in json:
+        lamb_includes = {}
         for i in json["lamb-includes"]:
             print("    Including " + i)
             include_json = read_json_and_handle_lamb_includes(includes_path, includes_path / i)
-            json = combine_json(json, include_json, True)
+            lamb_includes = combine_json(lamb_includes, include_json, True)
         json.pop("lamb-includes", None)
+        # Combine the includes but the current file takes precedence
+        json = combine_json(lamb_includes, json)
     return json
 
 def handle_system_preset(name, sub_path, prefix, vendor_dir):
