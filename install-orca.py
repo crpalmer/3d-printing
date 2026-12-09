@@ -149,10 +149,8 @@ def install_lamb():
                             write_json(system_dir / "lamb" / sub_path, json)
                             if "type" in json and json["type"] == "filament":
                                 print("    Adding custom filament " + json["name"])
+                                remove_filaments.append(re.sub(' @.*', '', json["name"]))
                                 new_filaments.append(json["name"])
-                                inherits = json.get('inherits')
-                                if inherits and not "@lamb" in inherits:
-                                    remove_filaments.append(re.sub(' @.*', '', inherits))
                     if filter:
                         to_filter = str(sub_path)
                         print("    skipping " + to_filter)
