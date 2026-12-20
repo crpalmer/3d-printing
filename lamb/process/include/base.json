@@ -13,6 +13,7 @@
     "support_interface_top_layers": "4",
     "thick_internal_bridges": "0",
     "top_shell_thickness": "1",
+    "prime_tower_infill_gap": "100",
     "wipe_tower_extra_spacing":	"100",
     "wipe_tower_sparse_layers_combination": "1"
 }
