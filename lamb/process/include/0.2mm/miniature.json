@@ -8,6 +8,7 @@
     "prime_volume": "3",
     "raft_first_layer_expansion": "5",
     "single_extruder_multi_material_priming": "1",
+    "support_ironing": "1",
     "support_type": "manual(auto)",
     "tree_support_wall_count": "2",
     "wall_loops": "5",
