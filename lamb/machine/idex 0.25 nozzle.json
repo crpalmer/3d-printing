@@ -1,7 +1,0 @@
-{
-    "name": "idex 0.25 nozzle",
-    "type": "machine",
-    "instantiation": "true",
-    "inherits": "idex base",
-    "lamb-includes": [ "dual-0.25mm.json" ]
-}
