@@ -1,5 +1,10 @@
-
 {
     "alternate_extra_wall": "1",
-    "enable_support": "1"
+    "enable_support": "1",
+    "raft_first_layer_expansion": "5",
+    "support_ironing": "1",
+    "support_type": "manual(auto)",
+    "support_base_pattern": "hollow",
+    "tree_support_branch_diameter_organic": "1"
 }
+

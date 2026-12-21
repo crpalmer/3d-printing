@@ -5,6 +5,7 @@
     "bottom_shell_thickness": "1",
     "ensure_vertical_shell_thickness": "ensure_moderate",
     "flush_into_support": "0",
+    "high_precision_gcode": "1",
     "mmu_segmented_region_max_width": "1",
     "raft_first_layer_density": "100%",
     "reduce_infill_retraction": "0",

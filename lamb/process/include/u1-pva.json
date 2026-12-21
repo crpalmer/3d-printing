@@ -1,0 +1,6 @@
+{
+    "lamb-includes": [ "pva.json" ],
+    "support_filament": "4",
+    "support_interface_filament": "4",
+    "enable_tower_interface_features": "0"
+}
