@@ -2,7 +2,7 @@
 {
     "name": " 0.04mm miniature PVA @U1 (0.2 and 0.4 nozzle)",
     "inherits": "0.08 High Quality @Snapmaker U1 (0.2 nozzle) @lamb",
-    "lamb-includes": [ "u1.json", "0.2mm/line-widths.json", "0.2mm/miniature.json", "u1-pva.json" ],
+    "lamb-includes": [ "u1.json", "0.2mm/miniature.json", "u1-pva.json" ],
     "instantiation": "true",
     "compatible-printers": [
 	"Snapmaker U1 (0.2 and 0.4 nozzle)"

@@ -1,6 +1,6 @@
 
 {
-    "lamb-includes": [ "miniature.json" ],
+    "lamb-includes": [ "0.2mm/miniature-line-widths.json", "miniature.json" ],
     "alternate_extra_wall": "1",
     "enable_support": "1",
     "prime_tower_width": "10",
