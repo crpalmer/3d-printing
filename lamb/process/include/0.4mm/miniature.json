@@ -1,4 +1,5 @@
 {
+    "lamb-includes": [ "miniature.json" ],
     "alternate_extra_wall": "1",
     "enable_support": "1",
     "raft_first_layer_expansion": "5",

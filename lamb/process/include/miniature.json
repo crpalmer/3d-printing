@@ -1,0 +1,7 @@
+{
+    "slice_closing_radius": "0.001",
+    "resolution": "0.001",
+    "min_bead_width": "25",
+    "min_feature_size": "5",
+    "wall_sequence": "inner-outer-inner wall"
+}
