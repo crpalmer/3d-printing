@@ -3,7 +3,7 @@
     "prime_tower_width": "12",
     "prime_volume": "5",
     "slicing_pipeline_plugin": [
-        "U1 print setup"
+	"Set & Send · U1 setup"
     ],
     "support_type": "tree(auto)",
     "wipe_tower_rib_width": "2",
