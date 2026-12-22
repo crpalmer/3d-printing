@@ -1,0 +1,11 @@
+{
+    "line_width": "105%",
+    "initial_layer_line_width": "125%",
+    "outer_wall_line_width": "105%",
+    "inner_wall_line_width": "110%",
+    "top_surface_line_width": "105%",
+    "sparse_infill_line_width": "112.5%",
+    "internal_solid_infill_line_width": "105%",
+    "support_line_width": "105%",
+    "bridge_line_width": "100%"
+}

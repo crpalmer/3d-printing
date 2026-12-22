@@ -1,0 +1,6 @@
+{
+    "lamb-includes": [ "0.4mm/line-widths.json" ],
+    "line_width": "100%",
+    "outer_wall_line_width": "100%",
+    "inner_wall_line_width": "100%"
+}
