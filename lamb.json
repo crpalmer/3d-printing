@@ -1,6 +1,6 @@
 {
     "name": "lamb",
-    "version": "01.00.00.124",
+    "version": "01.00.00.132",
     "force_update": "0",
     "description": "Lam-B's printers",
     "machine_model_list": [
@@ -330,6 +330,10 @@
 	{
 	    "name": "eSUN PLA= @lamb",
 	    "sub_path": "filament/esun/pla+.json"
+	},
+	{
+	    "name": "Polymaker G-Flex @lamb",
+	    "sub_path": "filament/polymaker/g-flex.json"
 	},
 	{
 	    "name": "Panchroma PLA @lamb",
