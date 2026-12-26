@@ -1,6 +1,7 @@
 {
     "lamb-includes": [ "base.json" ],
     "bridge_flow": "1",
+    "enable_arc_fitting": "0",
     "enable_overhang_speed": "0",
     "internal_bridge_flow": "1",
     "prime_tower_width": "5",
